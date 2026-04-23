@@ -1,0 +1,6 @@
+@ReproConsumesOverrideOpenApi_HostAddress = http://localhost:5145
+
+GET {{ReproConsumesOverrideOpenApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
